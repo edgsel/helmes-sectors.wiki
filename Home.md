@@ -166,11 +166,14 @@ Adjacency List chosen because sectors are static, small dataset, and tree is bui
 
 Considered alternatives: session-based, oAuth 2.0, API keys
 
-JWT chosen because:
-- Stateless — no session storage needed
-- Scalable — any server instance can verify
-- SPA-friendly — works naturally with Angular
-- Most common for REST APIs
+
+| Decision | Reasoning |
+|----------|-----------|
+| Stateless| No session storage needed |
+| Scalable | Any server instance can verify |
+| SPA-friendly | works naturally with Angular|
+| Standardized | Commonly used in REST APIs |
+
 
 #### Input Validation
 
