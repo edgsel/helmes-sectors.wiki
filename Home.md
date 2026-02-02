@@ -142,14 +142,14 @@ src/app/
 
 ### Key Decisions
 
+Considered alternatives: Path Enumeration, Nested Set, Closure Table
+
 | Decision | Reasoning |
 |----------|-----------|
-| UUID for applications | Security (non-guessable), distributed-friendly |
-| Self-referencing sectors | Natural tree structure, single table, efficient queries |
-| Many-to-many for sectors | User can select multiple sectors per application |
-| `sector_level` column | Optimize tree building, avoid recursive queries |
-
----
+| Adjacency List (self-referencing) | Small dataset (~80 sectors), static data, simplest to understand and maintain |
+| `sector_level` column | Single-pass tree building in app layer, no recursive SQL needed |
+| UUID for applications | Non-guessable IDs, secure, distributed-friendly |
+| Many-to-many (application_sectors) | User can select multiple sectors per application |
 
 ## Security
 
