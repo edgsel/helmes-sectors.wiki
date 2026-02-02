@@ -1,7 +1,5 @@
 # Helmes Sectors — Technical Documentation
 
-## Overview
-
 Full-stack application for managing sector-based applications with user authentication
 
 **Repository:** https://github.com/edgsel/helmes-sectors
