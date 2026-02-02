@@ -11,7 +11,7 @@ Full-stack application for managing sector-based applications with user authenti
 - Create, view, and edit applications
 - Hierarchical sector selection (tree structure)
 - Input validation (frontend + backend)
-
+![alt](url)
 ---
 
 ## Tech Stack
@@ -137,25 +137,8 @@ src/app/
 
 ### ER Diagram
 
-```
-┌──────────────┐       ┌──────────────────────┐       ┌──────────────┐
-│    users     │       │    applications      │       │   sectors    │
-├──────────────┤       ├──────────────────────┤       ├──────────────┤
-│ id (PK)      │───┐   │ id (PK, UUID)        │   ┌───│ id (PK)      │
-│ username     │   │   │ user_id (FK)         │───┘   │ parent_id(FK)│──┐
-│ password_hash│   └──►│ applicant_name       │       │ name         │  │
-│ created_at   │       │ agreed_to_terms      │       │ sector_level │  │
-│ updated_at   │       │ created_at           │       │ created_at   │  │
-└──────────────┘       │ updated_at           │       │ updated_at   │◄─┘
-                       └──────────────────────┘       └──────────────┘
-                                 │                           │
-                                 │    ┌───────────────────┐  │
-                                 └───►│application_sectors│◄─┘
-                                      ├───────────────────┤
-                                      │ application_id(FK)│
-                                      │ sector_id (FK)    │
-                                      └───────────────────┘
-```
+<img width="1139" height="1133" alt="Screenshot 2026-02-02 at 11 52 04" src="https://github.com/user-attachments/assets/7a9cdbb5-14ac-40ea-b462-3b502d21c24e" />
+
 
 ### Key Decisions
 
