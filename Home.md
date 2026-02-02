@@ -242,5 +242,5 @@ Given more time or production requirements:
 - [ ] httpOnly cookies for JWT
 - [ ] CSRF protection
 - [ ] CORS configuration (Currently handled via Angular proxy in development. For production, would configure allowed origins on backend)
-- [ ] Content Security Policy headers
+- [ ] CSP headers
 - [ ] Dependency vulnerability scanning
