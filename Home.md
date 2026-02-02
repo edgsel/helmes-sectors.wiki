@@ -11,7 +11,6 @@ Full-stack application for managing sector-based applications with user authenti
 - Create, view, and edit applications
 - Hierarchical sector selection (tree structure)
 - Input validation (frontend + backend)
-![alt](url)
 ---
 
 ## Tech Stack
@@ -65,7 +64,7 @@ src/main/java/com/helmes/
 **Why this structure:**
 - Clear separation of concerns
 - Each layer has single responsibility
-- Easy to test in isolation
+- Easy to test
 - Easy to scale and maintain
 
 ### Frontend Structure
@@ -75,7 +74,6 @@ src/app/
 ├── core/
 │   ├── api/           # API services
 │   ├── guards/        # Route protection
-│   ├── services/      # Auth, notification service
 │   ├── interceptors/  # JWT injection, error handling
 │   └── services/      # Auth, notification service
 ├── features/
@@ -204,20 +202,6 @@ Considered alternatives: Path Enumeration, Nested Set, Closure Table
 - `ApplicationControllerIT` — full CRUD flow
 - `SectorControllerIT` — tree endpoint
 
-### Running Tests
-
-```bash
-# Unit tests only
-./gradlew test
-
-# Integration tests only
-./gradlew integrationTest
-
-# All tests
-./gradlew check
-```
-
----
 
 ## Trade-offs
 
@@ -242,13 +226,15 @@ Given more time or production requirements:
 - [ ] Rate limiting for auth endpoints
 - [ ] Logging (more info, auditing)
 - [ ] DTO auto-generation based on OpenAPI spec
+- [ ] Codestyling
 
 ### Frontend
-- [ ] E2E tests with Playwright
+- [ ] E2E tests
 - [ ] i18n support
+- [ ] Codestyling
 
 ### Infrastructure
-- [ ] ELK stack for logging
+- [ ] ELK for logging
 - [ ] Separate environments (dev, staging, prod)
 
 ### Security
