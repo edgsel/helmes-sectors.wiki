@@ -137,7 +137,7 @@ src/app/
 
 ### ER Diagram
 
-<img width="1139" height="700" alt="Screenshot 2026-02-02 at 11 52 04" src="https://github.com/user-attachments/assets/7a9cdbb5-14ac-40ea-b462-3b502d21c24e" />
+<img width="700" height="700" alt="Screenshot 2026-02-02 at 11 52 04" src="https://github.com/user-attachments/assets/7a9cdbb5-14ac-40ea-b462-3b502d21c24e" />
 
 
 ### Key Decisions
