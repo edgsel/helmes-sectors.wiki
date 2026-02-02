@@ -75,7 +75,7 @@ src/app/
 │   ├── api/           # API services
 │   ├── guards/        # Route protection
 │   ├── interceptors/  # JWT injection, error handling
-│   └── services/      # Auth, notification service
+│   └── services/      # Auth, notification services
 ├── features/
 │   ├── applications/  # Application CRUD components
 │   └── auth/          # Login, registration components
@@ -173,7 +173,7 @@ Considered alternatives: session-based, oAuth 2.0, API keys
 |----------|-----------|
 | Stateless| No session storage needed |
 | Scalable | Any server instance can verify |
-| SPA-friendly | works naturally with Angular|
+| SPA-friendly | Works naturally with Angular |
 | Standardized | Commonly used in REST APIs |
 
 
