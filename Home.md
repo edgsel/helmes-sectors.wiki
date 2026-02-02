@@ -2,7 +2,7 @@
 
 ## Overview
 
-Full-stack application for managing sector-based applications with user authentication.
+Full-stack application for managing sector-based applications with user authentication
 
 **Repository:** https://github.com/edgsel/helmes-sectors
 
@@ -121,13 +121,13 @@ src/app/
 ```
 
 ### Error Codes
-- `VALIDATION_ERROR` — Input validation failed
-- `INVALID_CREDENTIALS` — Authentication failed
-- `APPLICATION_NOT_FOUND` — Application doesn't exist or access denied
-- `SECTORS_NOT_FOUND` — One or more sectors don't exist
-- `PARENT_SECTOR_SELECTED` — Cannot select non-leaf sectors
-- `USER_EXISTS` — Username already taken
-- `MALFORMED_REQUEST` — Invalid JSON format
+- `VALIDATION_ERROR` - Input validation failed
+- `INVALID_CREDENTIALS` - Authentication failed
+- `APPLICATION_NOT_FOUND` - Application doesn't exist or access denied
+- `SECTORS_NOT_FOUND` - One or more sectors don't exist
+- `PARENT_SECTOR_SELECTED` - Cannot select non-leaf sectors
+- `USER_EXISTS` - Username already taken
+- `MALFORMED_REQUEST` - Invalid JSON format
 
 ---
 
@@ -206,15 +206,15 @@ Considered alternatives: session-based, oAuth 2.0, API keys
 ### Coverage
 
 **Unit Tests:**
-- `UserServiceTest` — registration, authentication logic
-- `ApplicationServiceTest` — CRUD operations, validation
-- `SectorServiceTest` — tree building
-- `JwtServiceTest` — token generation, parsing
+- `UserServiceTest` - registration, authentication logic
+- `ApplicationServiceTest` - CRUD operations, validation
+- `SectorServiceTest` - tree building
+- `JwtServiceTest` - token generation, parsing
 
 **Integration Tests:**
-- `UserControllerIT` — register, login endpoints
-- `ApplicationControllerIT` — full CRUD flow
-- `SectorControllerIT` — tree endpoint
+- `UserControllerIT` - register, login endpoints
+- `ApplicationControllerIT` - full CRUD flow
+- `SectorControllerIT` - tree endpoint
 
 
 ## Trade-offs
