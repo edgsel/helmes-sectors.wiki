@@ -131,12 +131,11 @@ src/app/
 
 ---
 
-### Database Design (ER Diagram)
+## Database Design (ER Diagram)
 
 <img width="650" height="600" alt="Screenshot 2026-02-02 at 11 52 04" src="https://github.com/user-attachments/assets/7a9cdbb5-14ac-40ea-b462-3b502d21c24e" />
 
-
-### Key Decisions
+## Key Decisions
 
 Considered alternatives: Path Enumeration, Nested Set, Closure Table
 
@@ -147,19 +146,33 @@ Considered alternatives: Path Enumeration, Nested Set, Closure Table
 | UUID for applications | Non-guessable IDs, secure, distributed-friendly |
 | Many-to-many (application_sectors) | User can select multiple sectors per application |
 
-## Security
+#### Why Adjacency List?
 
-### Authentication
+Adjacency List chosen because sectors are static, small dataset, and tree is built in application layer with `sector_level` optimization.
+
+### Security
+
+#### Authentication
 - **Password hashing:** BCrypt with salt
 - **JWT tokens:** Signed with HS256, 1 hour expiration
 - **Token storage:** LocalStorage (frontend)
 
-### Authorization
+#### Authorization
 - Protected routes require valid JWT
 - Users can only access their own applications
 - JWT validated on every request via filter
 
-### Input Validation
+#### Why JWT?
+
+Considered alternatives: session-based, oAuth 2.0, API keys
+
+JWT chosen because:
+- Stateless — no session storage needed
+- Scalable — any server instance can verify
+- SPA-friendly — works naturally with Angular
+- Most common for REST APIs
+
+#### Input Validation
 
 | Layer | What | How |
 |-------|------|-----|
@@ -167,7 +180,7 @@ Considered alternatives: Path Enumeration, Nested Set, Closure Table
 | Backend | DTO validation | Jakarta Validation (`@Valid`, `@Size`, `@Pattern`) |
 | Backend | Business rules | Service layer checks |
 
-### Protection Against
+#### Protection Against
 
 | Threat | Protection |
 |--------|------------|
