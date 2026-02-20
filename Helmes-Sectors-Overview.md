@@ -171,7 +171,6 @@ Considered alternatives: session-based, oAuth 2.0, API keys
 |----------|-----------|
 | Stateless| No session storage needed |
 | Scalable | Any server instance can verify |
-| SPA-friendly | Works naturally with Angular |
 | Standardized | Commonly used in REST APIs |
 
 
@@ -254,7 +253,6 @@ Given more time or production requirements:
 ### Security
 - [ ] HTTPS everywhere
 - [ ] httpOnly cookies for JWT
-- [ ] CSRF protection
 - [ ] CORS configuration (Currently handled via Angular proxy in development. For production, would configure allowed origins on backend)
 - [ ] CSP headers
 - [ ] Dependency vulnerability scanning
